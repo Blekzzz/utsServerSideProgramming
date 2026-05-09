@@ -41,7 +41,6 @@ require_once 'classes/Product.php';
                 <td>Rp <?= number_format($row['harga'], 0, ',', '.'); ?></td>
                 <td>
                     <?php 
-                    // Logika Deteksi Stok Menipis (CPMK102)
                     if ($row['stok'] < 5) {
                         echo "<strong style='color:red;'>Stok Menipis!</strong>";
                     } else {
